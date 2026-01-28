@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="network programming/CLient.csproj" />
+  <Project Path="Server/Server.csproj" />
+</Solution>
